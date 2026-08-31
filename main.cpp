@@ -14,7 +14,7 @@ int main(int argc, char *argv[])
         &app,
         []() { QCoreApplication::exit(-1); },
         Qt::QueuedConnection);
-    engine.loadFromModule("simple_qml_test", "Main");
+    engine.loadFromModule("sample_qml_test", "Main");
 
     return QGuiApplication::exec();
 }
