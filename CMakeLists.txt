@@ -38,6 +38,15 @@ target_link_libraries(appsample_qml_test
     PRIVATE Qt6::Quick
 )
 
+# QtQuick.VirtualKeyboard pulls in QtMultimedia, whose plugins are all linked
+# statically on iOS. The FFmpeg backend shipped for iOS has no FFmpeg libraries
+# to link against, so keep only the native AVFoundation backend.
+if(IOS)
+    qt_import_plugins(appsample_qml_test
+        INCLUDE_BY_TYPE multimedia Qt6::QDarwinMediaPlugin
+    )
+endif()
+
 install(TARGETS appsample_qml_test
     BUNDLE DESTINATION .
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}

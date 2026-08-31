@@ -19,6 +19,11 @@ ApplicationWindow {
     property color light: "#e0e0e0"
 
 
+    Rectangle {
+        anchors.fill: parent
+        color: "green"
+    }
+
     InputPanel {
         id: inputPanel
         z: 99
