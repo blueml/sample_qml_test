@@ -22,6 +22,16 @@ ApplicationWindow {
     Rectangle {
         anchors.fill: parent
         color: "green"
+        ColumnLayout {
+            anchors.fill: parent
+            TextEdit {
+                Layout.fillWidth: true
+                text: "Hello"
+            }
+            Item {
+                Layout.fillHeight: true
+            }
+        }
     }
 
     InputPanel {
