@@ -1,0 +1,3 @@
+{
+    "cmake.configureArgs": ["-DCMAKE_PREFIX_PATH=/home/blueml/Qt/6.12.1/gcc_64"]
+}
